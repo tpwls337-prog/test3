@@ -1,72 +1,59 @@
-from wagtail.contrib.modeladmin.options import (
-    ModelAdmin, ModelAdminGroup, modeladmin_register)
+from wagtail.snippets.models import register_snippet
+from wagtail.snippets.views.snippets import SnippetViewSet, SnippetViewSetGroup
 
 from bakerydemo.breads.models import Country, BreadIngredient, BreadType
 from bakerydemo.base.models import People, FooterText
 
 '''
-N.B. To see what icons are available for use in Wagtail menus and StreamField block types,
-enable the styleguide in settings:
-
-INSTALLED_APPS = (
-   ...
-   'wagtail.contrib.styleguide',
-   ...
-)
-
-or see https://thegrouchy.dev/general/2015/12/06/wagtail-streamfield-icons.html
-
-This demo project includes the full font-awesome set via CDN in base.html, so the entire
-font-awesome icon set is available to you. Options are at https://fontawesome.com/icons .
+The admin menus "Bread Categories" and "Bakery Misc" were built with
+wagtail.contrib.modeladmin, which was removed in Wagtail 6.0. They are now
+snippet viewsets grouped the same way. The models are no longer decorated with
+@register_snippet; registering the groups below registers them as snippets.
 '''
 
 
-class BreadIngredientAdmin(ModelAdmin):
-    # These stub classes allow us to put various models into the custom "Wagtail Bakery" menu item
-    # rather than under the default Snippets section.
+class BreadIngredientViewSet(SnippetViewSet):
     model = BreadIngredient
     search_fields = ('name', )
 
 
-class BreadTypeAdmin(ModelAdmin):
+class BreadTypeViewSet(SnippetViewSet):
     model = BreadType
     search_fields = ('title', )
 
 
-class BreadCountryAdmin(ModelAdmin):
+class BreadCountryViewSet(SnippetViewSet):
     model = Country
     search_fields = ('title', )
 
 
-class BreadModelAdminGroup(ModelAdminGroup):
+class BreadViewSetGroup(SnippetViewSetGroup):
     menu_label = 'Bread Categories'
-    menu_icon = 'fa-suitcase'  # change as required
+    menu_icon = 'suitcase'
     menu_order = 200  # will put in 3rd place (000 being 1st, 100 2nd)
-    items = (BreadIngredientAdmin, BreadTypeAdmin, BreadCountryAdmin)
+    items = (BreadIngredientViewSet, BreadTypeViewSet, BreadCountryViewSet)
 
 
-class PeopleModelAdmin(ModelAdmin):
+class PeopleViewSet(SnippetViewSet):
     model = People
-    menu_label = 'People'  # ditch this to use verbose_name_plural from model
-    menu_icon = 'fa-users'  # change as required
+    menu_label = 'People'
+    icon = 'group'
     list_display = ('first_name', 'last_name', 'job_title', 'thumb_image')
     list_filter = ('job_title', )
     search_fields = ('first_name', 'last_name', 'job_title')
 
 
-class FooterTextAdmin(ModelAdmin):
+class FooterTextViewSet(SnippetViewSet):
     model = FooterText
     search_fields = ('body',)
 
 
-class BakeryModelAdminGroup(ModelAdminGroup):
+class BakeryViewSetGroup(SnippetViewSetGroup):
     menu_label = 'Bakery Misc'
-    menu_icon = 'fa-cutlery'  # change as required
+    menu_icon = 'utensils'
     menu_order = 300  # will put in 4th place (000 being 1st, 100 2nd)
-    items = (PeopleModelAdmin, FooterTextAdmin)
+    items = (PeopleViewSet, FooterTextViewSet)
 
 
-# When using a ModelAdminGroup class to group several ModelAdmin classes together,
-# you only need to register the ModelAdminGroup class with Wagtail:
-modeladmin_register(BreadModelAdminGroup)
-modeladmin_register(BakeryModelAdminGroup)
+register_snippet(BreadViewSetGroup)
+register_snippet(BakeryViewSetGroup)
