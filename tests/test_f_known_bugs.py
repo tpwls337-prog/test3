@@ -34,7 +34,7 @@ class KnownBugTests(BakeryTestCase):
         Elasticsearch 갈래(테스트용 백엔드)에서 일반 페이지(About)가 "Bread"로 나온다.
         """
         with override_settings(WAGTAILSEARCH_BACKENDS=FAKE_ES):
-            got = self.same_view('es_about', '/search/?q=about', vw.search_results)
+            got = self.same_view('es_about', '/search/?q=about', vw.search_results_unordered)
         self.original_has(['Bread About'] == [t for t in got['text'] if t.endswith('About')], 'About이 Bread 라벨')
 
     def test_L116_bug_form_page_intro(self):

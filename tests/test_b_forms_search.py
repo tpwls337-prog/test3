@@ -93,14 +93,16 @@ class SearchTests(BakeryTestCase):
         """
         db = {q: self.same_view('db_' + q, '/search/?q=' + q, vw.search_results) for q in ('about', 'gallery')}
         with override_settings(WAGTAILSEARCH_BACKENDS=FAKE_ES):
-            es = {q: self.same_view('es_' + q, '/search/?q=' + q, vw.search_results) for q in ('about', 'gallery')}
+            es = {q: self.same_view('es_' + q, '/search/?q=' + q, vw.search_results_unordered)
+                  for q in ('about', 'gallery')}
         self.original_has(['/about/', 'About'] not in [list(l) for l in db['about']['links']] and
                           ['/about/', 'About'] in [list(l) for l in es['about']['links']] and
                           not db['gallery']['links'] and es['gallery']['links'], 'ES 설정에서만 일반 페이지가 나온다')
 
     def test_L076_search_labels_and_links(self):
         """keep.md:76 결과 라벨(Blog post: / Location: / Bread)과 링크."""
-        got = self.same_view('bread', '/search/?q=bread', vw.search_results)
+        got = self.same_view('bread', '/search/?q=bread', vw.search_results,
+                             known_change=lambda view: vw.without_index_leak(view, 'bread'))
         iceland = self.same_view('iceland', '/search/?q=iceland', vw.search_results)
         labels = {t.split(' ')[0] for t in got['text'] + iceland['text']}
         self.original_has({'Blog', 'Location:', 'Bread'} <= labels, '세 라벨')

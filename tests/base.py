@@ -355,13 +355,19 @@ class BakeryTestCase(TestCase):
         self.assertEqual(current, original, msg)
         return original
 
-    def same_view(self, case, path, view, **kwargs):
-        """같은 요청을 보내 `view(output)`(보이는 글 · 순서 · 링크)가 원본과 같은지 보고 원본의 값을 돌려준다."""
+    def same_view(self, case, path, view, known_change=None, **kwargs):
+        """같은 요청을 보내 `view(output)`(보이는 글 · 순서 · 링크)가 원본과 같은지 보고 원본의 값을 돌려준다.
+
+        known_change: 원본의 보기에서 「알고 받아들인 차이」를 빼는 함수 (예: 고쳐진 원본 버그). 기대값 파일은 그대로다.
+        """
         current, original = self.fetch(case, path, **kwargs)
         self.assertEqual(current.status, original.status, '%s 상태 코드' % case)
         self.assertEqual(current.location, original.location, '%s 이동 주소' % case)
         self.assertEqual(current.redirects, original.redirects, '%s 이동 경로' % case)
-        return self.same(view(current), view(original), case)
+        expected = view(original)
+        if known_change is not None:
+            expected = known_change(expected)
+        return self.same(view(current), expected, case)
 
     def original_has(self, condition, what):
         """원본 출력이 이 줄 끝의 값을 실제로 보여 줬는지 (데이터가 그 값을 건드렸는지) 확인한다."""

@@ -3,6 +3,7 @@
 태그 이름 · 클래스 · 들여쓰기 같은 HTML 세부는 비교하지 않는다. 표준 라이브러리 html.parser만 쓴다
 (판을 올려도 이 파일은 그대로 돈다). 브라우저처럼 <a> 안에 <a>가 열리면 앞의 <a>를 닫는다.
 """
+import os
 import re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -188,6 +189,29 @@ def links(node):
             for a in find_all(node, lambda n: n.tag == 'a' and 'href' in n.attrs)]
 
 
+# 저장소가 같은 이름을 피하려고 붙이는 임의 꼬리(_XXXXXXX)는 Django 4.0에서는 확장자 앞에,
+# Django 5.1+에서는 첫 점 앞(원본 그림 이름 바로 뒤)에 붙는다. 둘 다 버린다.
+# 첫 점 앞의 꼬리는 진짜 이름(roberta_johnson)과 모양이 같아서, 예제 데이터의 원본 그림 이름과 대조해 가른다.
+_ORIGINAL_IMAGES_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                    'bakerydemo', 'base', 'fixtures', 'media', 'original_images')
+try:
+    _KNOWN_STEMS = {os.path.splitext(f)[0].lower() for f in os.listdir(_ORIGINAL_IMAGES_DIR)}
+except OSError:  # pragma: no cover
+    _KNOWN_STEMS = set()
+
+
+def _is_known_stem(stem):
+    stem = stem.lower()
+    return any(known.startswith(stem) for known in _KNOWN_STEMS)  # 렌디션 이름은 잘릴 수 있다
+
+
+def _without_storage_suffix(stem):
+    m = re.match(r'^(?P<base>.+)_[A-Za-z0-9]{7}$', stem)
+    if m and not _is_known_stem(stem) and _is_known_stem(m.group('base')):
+        return m.group('base')
+    return stem
+
+
 _RENDITION = re.compile(
     r'^(?P<stem>.+?)\.(?:[0-9a-f]{8}\.)?'
     r'(?P<spec>(?:fill|width|height|max|min|scale|original)-?[^._]*(?:\.(?:format|jpegquality|webpquality|bgcolor)-[^._]*)*)'
@@ -205,7 +229,8 @@ def image_key(url):
         m = _RENDITION.match(name)
         if m:
             # 형식 · 화질 꼬리(.format-webp 등)는 버리고 자르기 · 크기 규격만 남긴다
-            return '%s|%s' % (m.group('stem')[:12].lower(), m.group('spec').split('.')[0])
+            stem = _without_storage_suffix(m.group('stem'))
+            return '%s|%s' % (stem[:12].lower(), m.group('spec').split('.')[0])
         return 'rendition?|' + name
     if '/media/original_images/' in path:
         return 'original|' + name.lower()

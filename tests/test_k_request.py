@@ -33,7 +33,7 @@ class RequestedFeatureTests(BakeryTestCase):
         assets = vw.menu_asset_urls(home.doc)
         self.same(assets, vw.menu_asset_urls(home_original.doc))
         got, original_assets = self.observe('menu_assets', vw.fetch_assets(self.client, assets))
-        self.same(got, original_assets)
+        self.same(vw.without_content_type(got), vw.without_content_type(original_assets))
 
     def test_L009_K2_blog_order_and_tag_filter(self):
         """keep.md:9 ★ 블로그: 글 목록의 순서가 그대로이고, 태그를 누르면 그 태그의 글만 남는다."""
@@ -86,7 +86,8 @@ class RequestedFeatureTests(BakeryTestCase):
         """keep.md:12 ★ 검색: 검색하면 맞는 글 · 빵 · 매장이 나온다."""
         labels = set()
         for q in ('bread', 'iceland'):
-            got = self.same_view('search_' + q, '/search/?q=' + q, vw.search_results)
+            got = self.same_view('search_' + q, '/search/?q=' + q, vw.search_results,
+                                known_change=lambda view, q=q: vw.without_index_leak(view, q))
             labels.update(b.split(' ')[0] for b in got['text'])
         self.original_has({'Blog', 'Location:', 'Bread'} <= labels, '글 · 매장 · 빵 결과')
 

@@ -12,10 +12,16 @@ GOOD_FORM = {'subject': 'Hello', 'your_name': 'Test User', 'your_email': 'test@e
 
 class ApiTests(BakeryTestCase):
 
-    def _same_json(self, case, path):
+    def _same_json(self, case, path, known_change=None, normalize=None):
+        """known_change: 원본 출력에서만 뺄 「알고 받아들인 차이」. normalize: 양쪽에 똑같이 적용하는 비교 규칙."""
         current, original = self.fetch(case, path)
         self.same(current.status, original.status, case)
-        self.same(current.json(), original.json(), case)
+        got, expected = current.json(), original.json()
+        if known_change is not None:
+            expected = known_change(expected)
+        if normalize is not None:
+            got, expected = normalize(got), normalize(expected)
+        self.same(got, expected, case)
         return original
 
     def test_L087_api_pages_filters_and_fields(self):
@@ -40,8 +46,17 @@ class ApiTests(BakeryTestCase):
             ('detail_missing', '/api/v2/pages/9999/'),
             ('find_by_path', '/api/v2/pages/find/?html_path=/breads/anpan/'),
         ]
-        statuses = {case: self._same_json(case, path).status for case, path in cases
-                    if case != 'find_by_path'}
+        # ?search=bread: 원본 색인 버그로만 나온 Bagel(id 39)은 원본 출력에서 빼고(tests/views.py INDEX_LEAK_*),
+        # 검색 점수 순서는 검색 백엔드(2.16 SQLite → modelsearch)마다 달라 항목 · 값 · 건수만 본다.
+        statuses = {}
+        for case, path in cases:
+            if case == 'find_by_path':
+                continue
+            if case == 'search':
+                statuses[case] = self._same_json(case, path, known_change=vw.api_without_index_leak,
+                                                 normalize=vw.api_items_unordered).status
+            else:
+                statuses[case] = self._same_json(case, path).status
         current, original = self.fetch('find_by_path', '/api/v2/pages/find/?html_path=/breads/anpan/')
         self.same([current.status, current.location], [original.status, original.location])
         self.original_has(statuses['type_bread'] == 200 and statuses['detail_missing'] == 404, '필터 · 없는 상세')

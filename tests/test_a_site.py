@@ -39,7 +39,7 @@ class SiteWideTests(BakeryTestCase):
             self.same(vw.menu_asset_urls(current.doc), vw.menu_asset_urls(original.doc))
         files = vw.menu_asset_urls(original.doc)
         got, expected = self.observe('menu_assets', vw.fetch_assets(self.client, files))
-        self.same(got, expected)
+        self.same(vw.without_content_type(got), vw.without_content_type(expected))
         js = vw.asset_bytes(self.client, '/static/js/bootstrap.min.js').decode('utf-8')
         css = vw.asset_bytes(self.client, '/static/css/bootstrap.min.css').decode('utf-8')
         self.original_has('collapse' in js and '.navbar-collapse' in css, 'JS의 collapse, CSS의 navbar-collapse')
@@ -97,7 +97,7 @@ class SiteWideTests(BakeryTestCase):
         url = '%s?%s=%s' % (form['action'], form['field'], 'bread')
         current, original = self.fetch('submit', url, follow=True)
         self.same(current.redirects, original.redirects)
-        self.same(vw.search_results(current), vw.search_results(original))
+        self.same(vw.search_results(current), vw.without_index_leak(vw.search_results(original), 'bread'))
         self.original_has(original.redirects == [['/search/?q=bread', 301]], '/search → /search/ 301')
 
     def test_L024_message_area_shows_tag_notice(self):
@@ -142,7 +142,8 @@ class SiteWideTests(BakeryTestCase):
         home, home_original = self.fetch('home', '/')
         static = vw.asset_urls(home.doc)
         self.same(static, vw.asset_urls(home_original.doc))
-        self.same(*self.observe('static', vw.fetch_assets(self.client, static)))
+        got_static, expected_static = self.observe('static', vw.fetch_assets(self.client, static))
+        self.same(vw.without_content_type(got_static), vw.without_content_type(expected_static))
         media = []
         with override_settings(ROOT_URLCONF='tests.dev_urls', DEBUG=True):
             for url in v.raw_image_urls(home.doc):

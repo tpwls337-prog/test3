@@ -73,3 +73,19 @@
 - `tests/error_urls.py`: 500 화면을 보려고 일부러 오류를 내는 주소를 앞에 붙인다.
 - `tests/fake_elasticsearch_backend.py`: 이름에 elasticsearch가 든 백엔드(실제 검색은 DB). 검색 view의 ES 갈래를 돈다.
 - `tests/data.py`: `wagtail.models`/`wagtail.core.models`, `search_promotions`/`wagtail.search`의 `Query`처럼 판에 따라 옮겨 가는 import는 양쪽을 받는다.
+
+## 업그레이드(Wagtail 8.1 · Django 6.0 · Python 3.12) 뒤 비교 규칙을 바꾼 곳
+
+기대값 파일(`tests/expected/`)은 그대로다. 테스트가 원본 출력을 읽어 비교하는 규칙만 바꿨다.
+
+| 무엇 | 왜 | 어디 |
+|---|---|---|
+| `bread` 검색의 Bagel 결과를 원본 출력에서만 뺀다 | 원본(Wagtail 2.16 SQLite 검색) 버그. 그림 39 「Rye Bread」의 색인 줄이 id가 같은 Bagel 페이지(39)에 붙어 나왔다. 8.1(modelsearch)에서 고쳐졌다 | `tests/views.py` `INDEX_LEAK_*`, K5 · L023 · L076 · L087 |
+| API `?search=` 결과는 항목 · 값 · 건수만, 순서는 보지 않는다 | 검색 점수 계산이 2.16 SQLite에서 modelsearch로 바뀌었다 | `tests/views.py` `api_items_unordered`, L087 |
+| 테스트용 ES 갈래의 결과는 순서를 보지 않는다 | 실제 검색은 DB 백엔드라 점수 순서는 기능이 아니다. 보는 것은 「일반 페이지까지 나오는지」 · 「Bread 라벨」 | `search_results_unordered`, L075 · L115 |
+| 정적 파일의 Content-Type은 비교하지 않는다(주소 · 상태 · 내용 sha256은 본다) | Python 3.12의 mimetypes가 `.js`를 `text/javascript`로 낸다. 화면 뒤 부품이다 | `without_content_type`, K1 · L019 · L027 |
+| 렌디션 이름의 저장소 꼬리를 첫 점 앞에서도 버린다 | Django 5.1+는 같은 이름을 피하는 꼬리를 첫 점 앞에 붙인다. 진짜 이름(`roberta_johnson`)은 예제 원본 그림 이름과 대조해 지킨다 | `tests/visible.py` `_without_storage_suffix` |
+
+검색어 기록(3건)은 앱에 데이터 마이그레이션 `bakerydemo/base/migrations/0008_copy_search_queries.py`를 넣어 지켰다
+(Wagtail 6.0부터 `wagtailsearchpromotions.0004_copy_queries`가 빈 마이그레이션이라, 2.16에서 한 번에 올리면 사라진다).
+실제 DB 사본을 `migrate` 한 번으로 올려 페이지 31 · 이미지 37 · 문의 1 · 태그 13 · 검색어 3 · 일별 히트 3을 확인했다.
