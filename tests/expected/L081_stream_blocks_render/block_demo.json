@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/block-demo/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "27ce2e0b6dd0e07c5f4be86f838059596b351d32c81021df0a4512d932190801",
+  "body_file": "block_demo.body.html"
+}

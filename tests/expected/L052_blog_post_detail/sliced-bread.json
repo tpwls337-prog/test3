@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/sliced-bread/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "c7ef69166a58b2c71ca98d28fb4ca7665d907f2dd9d35f3e3ffce6d2c5723f44",
+  "body_file": "sliced-bread.body.html"
+}

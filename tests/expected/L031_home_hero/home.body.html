@@ -1,0 +1,449 @@
+
+
+
+    
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>
+        
+            
+                Wagtail demo bakery
+            
+            
+                Home
+            
+        
+    </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+
+    <!-- Font Awesome Icons -->
+    
+    <link rel="stylesheet" href="/static/wagtailfontawesome/css/fontawesome.css">    
+
+    <!-- Custom Fonts -->
+    <link href="/static/css/font-alegreya.css" rel="stylesheet">
+    <link href="/static/css/font-lato.css" rel="stylesheet">
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="/static/css/main.css">
+
+    <link href="/static/css/font-lora.css" rel="stylesheet" type="text/css">
+    <link href="/static/css/font-open-sans.css" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="/static/js/html5shiv.min.js"></script>
+        <script src="/static/js/respond.min.js"></script>
+    <![endif]-->
+</head>
+
+
+<body class="template-home-page">
+
+
+
+    
+    
+
+<div class="header clearfix" role="banner">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <a href="/" class="logo">The Wagtail Bakery</a>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-label="Mobile menu" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                <form action="/search" method="get" class="search" role="search">
+                    <input name="q" type="text" placeholder="Search the site" aria-label="Search the site" autocomplete="off">
+                    <a href="#" class="search-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451 451"><path d="M447.05 428l-109.6-109.6c29.4-33.8 47.2-77.9 47.2-126.1C384.65 86.2 298.35 0 192.35 0 86.25 0 .05 86.3.05 192.3s86.3 192.3 192.3 192.3c48.2 0 92.3-17.8 126.1-47.2L428.05 447c2.6 2.6 6.1 4 9.5 4s6.9-1.3 9.5-4c5.2-5.2 5.2-13.8 0-19zM26.95 192.3c0-91.2 74.2-165.3 165.3-165.3 91.2 0 165.3 74.2 165.3 165.3s-74.1 165.4-165.3 165.4c-91.1 0-165.3-74.2-165.3-165.4z"></path></svg>
+                    </a>
+                </form>
+
+                
+                    <nav class="collapse navbar-collapse" id="main-navigation" role="navigation" aria-label="Primary site navigation">
+                        <ul class="nav nav-pills">
+                            
+                            
+                            
+
+
+
+  <li class="presentation breads">
+      
+          <a href="/breads/" role="menuitem">Breads</a>
+      
+  </li>
+
+  <li class="presentation locations">
+      
+          <a href="/locations/" role="menuitem">Locations</a>
+      
+  </li>
+
+  <li class="presentation blog">
+      
+          <a href="/blog/" role="menuitem">Blog</a>
+      
+  </li>
+
+  <li class="presentation gallery">
+      
+          <a href="/gallery/" role="menuitem">Gallery</a>
+      
+  </li>
+
+  <li class="presentation contactus">
+      
+          <a href="/contact-us/" role="menuitem">Contact Us</a>
+      
+  </li>
+
+  <li class="presentation about">
+      
+          <a href="/about/" role="menuitem">About</a>
+      
+  </li>
+
+
+                        </ul>
+                    </nav>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+    
+
+
+
+
+    
+    
+
+
+<nav class="breadcrumb-container" aria-label="breadcrumb" role="navigation">
+  <div class="container">
+      <div class="row">
+          <div class="col-lg-12">
+            
+          </div>
+      </div>
+  </div>
+</nav>
+
+
+<main role="main">
+    
+<div class="homepage">
+
+
+<div class="container-fluid hero" style="background-image:url('/media/images/breads1.2e16d0ba.fill-1920x600.jpg')">
+    <div class="hero-gradient-mask"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2 home-hero">
+                <h1>Welcome to the Wagtail Bakery!</h1>
+                <p class="lead">A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.</p>
+                
+                    <a href="/about/" class="hero-cta-link hvr-icon-forward">
+                        Learn more about Wagtail
+                    </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row promo-row">
+        <div class="col-sm-5 promo">
+            
+                <figure><img alt="Misc Breads" height="200" src="/media/images/Breads_1.2e16d0ba.fill-200x200-c100.jpg" width="200"></figure>
+                <div class="promo-text">
+                    <h3>Our most excellent bread</h3>
+                    <p>There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.</p>
+                </div>
+            
+        </div>
+
+        <div class="col-sm-6 col-sm-offset-1 feature-1">
+            
+            <h2>Breads</h2>
+                <div class="featured-children">
+                    
+                        <li>
+                            <div class="row">
+                                <div class="col-xs-4">
+                                    <a href="/breads/anadama-bread/">
+                                        <figure>
+                                            <img alt="Anadama_bread" height="140" src="/media/images/Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg" width="180">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="col-xs-8">
+                                    <h3><a href="/breads/anadama-bread/">Anadama</a></h3>
+                                </div>
+                            </div>
+                        </li>
+                    
+                        <li>
+                            <div class="row">
+                                <div class="col-xs-4">
+                                    <a href="/breads/anpan/">
+                                        <figure>
+                                            <img alt="Bunanpankatori" height="140" src="/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg" width="180">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="col-xs-8">
+                                    <h3><a href="/breads/anpan/">Anpan</a></h3>
+                                </div>
+                            </div>
+                        </li>
+                    
+                        <li>
+                            <div class="row">
+                                <div class="col-xs-4">
+                                    <a href="/breads/appam-hoppers/">
+                                        <figure>
+                                            <img alt="Appam" height="140" src="/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg" width="180">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="col-xs-8">
+                                    <h3><a href="/breads/appam-hoppers/">Appam</a></h3>
+                                </div>
+                            </div>
+                        </li>
+                    
+                        <li>
+                            <div class="row">
+                                <div class="col-xs-4">
+                                    <a href="/breads/arepa/">
+                                        <figure>
+                                            <img alt="Arepa" height="140" src="/media/images/Arepa_asada.2e16d0ba.fill-180x140-c100.jpg" width="180">
+                                        </figure>
+                                    </a>
+                                </div>
+                                <div class="col-xs-8">
+                                    <h3><a href="/breads/arepa/">Arepa</a></h3>
+                                </div>
+                            </div>
+                        </li>
+                    
+                </div>
+            
+        </div>
+    </div>
+</div>
+
+
+<div class="container-fluid streamfield">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7 streamfield-column">
+                <div class="block-paragraph_block"><p><b>Bread</b> is a <a href="https://en.wikipedia.org/wiki/Staple_food">staple food</a> prepared from a <a href="https://en.wikipedia.org/wiki/Dough">dough</a> of <a href="https://en.wikipedia.org/wiki/Flour">flour</a> and <a href="https://en.wikipedia.org/wiki/Water">water</a>, usually by <a href="https://en.wikipedia.org/wiki/Baking">baking</a>. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of <a href="https://en.wikipedia.org/wiki/Agriculture#History">agriculture</a>.</p><p>Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be <a href="https://en.wikipedia.org/wiki/Leaven">leavened</a> by processes such as reliance on naturally occurring <a href="https://en.wikipedia.org/wiki/Sourdough">sourdough</a> microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.</p>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 feature-2">
+            
+            <h2>Locations</h2>
+                <div class="featured-children row feature-2-row">
+                    
+                        <li class="col-sm-4 feature-2-item">
+                            <a href="/locations/new-york/">
+                                <figure>
+                                    <img alt="Glacier descending near Hof" height="210" src="/media/images/hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg" width="430">
+                                </figure>
+                            </a>
+                            <div class="feature-2-text">
+                                <h3><a href="/locations/new-york/">Hof</a></h3>
+                                <p>Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …</p>
+                            </div>
+                        </li>
+                    
+                        <li class="col-sm-4 feature-2-item">
+                            <a href="/locations/reykjavik/">
+                                <figure>
+                                    <img alt="Image by Sverrir Thorolfsson" height="210" src="/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg" width="430">
+                                </figure>
+                            </a>
+                            <div class="feature-2-text">
+                                <h3><a href="/locations/reykjavik/">Reykjavik</a></h3>
+                                <p>Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …</p>
+                            </div>
+                        </li>
+                    
+                        <li class="col-sm-4 feature-2-item">
+                            <a href="/locations/london/">
+                                <figure>
+                                    <img alt="Old buildings above Vik" height="210" src="/media/images/vik.2e16d0ba.fill-430x210-c100.jpg" width="430">
+                                </figure>
+                            </a>
+                            <div class="feature-2-text">
+                                <h3><a href="/locations/london/">Vik</a></h3>
+                                <p>Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …</p>
+                            </div>
+                        </li>
+                    
+                </div>
+            
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 feature-3">
+            
+            <h2>Blog</h2>
+                <div class="featured-children row">
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/wild-yeast/">
+                                <figure>
+                                    <img alt="Yeast" height="254" src="/media/images/yeast.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>Tracking Wild Yeast</h3>
+                            </a>
+                        </li>
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/bread-circuses/">
+                                <figure>
+                                    <img alt="Bedouins" height="254" src="/media/images/Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>Bread and Circuses</h3>
+                            </a>
+                        </li>
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/icelandic-baking/">
+                                <figure>
+                                    <img alt="Ølandshvedebrød" height="254" src="/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>The Great Icelandic Baking Show</h3>
+                            </a>
+                        </li>
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/joy-baking-soda/">
+                                <figure>
+                                    <img alt="Baking Soda" height="254" src="/media/images/bakingsoda.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>The Joy of (Baking) Soda</h3>
+                            </a>
+                        </li>
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/sliced-bread/">
+                                <figure>
+                                    <img alt="Sandwich Bread" height="254" src="/media/images/sliced.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>The Greatest Thing Since Sliced Bread</h3>
+                            </a>
+                        </li>
+                    
+                        <li class="col-md-4">
+                            <a href="/blog/desserts-benefits/">
+                                <figure>
+                                    <img alt="Boston Cream Pie" height="254" src="/media/images/bostoncream.2e16d0ba.fill-430x254-c100.jpg" width="430">
+                                </figure>
+                                <h3>Desserts with Benefits</h3>
+                            </a>
+                        </li>
+                    
+                </div>
+            
+        </div>
+    </div>
+</div>
+</div>
+
+</main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        
+
+<div class="container" role="contentinfo">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <ul class="list-inline text-center">
+                <li>
+                    <a href="https://github.com/wagtail/wagtail">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/wagtailcms" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://wagtail.org/" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-link fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+            </ul>
+            
+
+<div class="copyright text-center text-muted" role="note">
+    <p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>"If you read a lot you're well read / If you eat a lot you're well bread."</i></p>
+</div>
+
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    
+    <script src="/static/js/jquery-1.12.4.min.js"></script>
+    <script src="/static/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+{
+  "observed": "query_hits",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "chocolate": [
+      [
+        "2019-02-11",
+        2
+      ]
+    ],
+    "circus": [
+      [
+        "2019-02-24",
+        1
+      ]
+    ],
+    "london": [
+      [
+        "2019-02-15",
+        1
+      ]
+    ],
+    "zebra": [
+      [
+        "2022-04-11",
+        6
+      ]
+    ]
+  }
+}

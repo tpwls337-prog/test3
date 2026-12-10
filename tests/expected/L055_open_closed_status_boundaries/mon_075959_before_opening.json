@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/locations/new-york/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T07:59:59"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "7603a85973e4569d52335a2f9e8521cf89b96cfe3efbfa1497d939c63b29cb3d",
+  "body_file": "mon_075959_before_opening.body.html"
+}

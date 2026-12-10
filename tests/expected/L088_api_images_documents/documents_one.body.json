@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "total_count": 1
+    },
+    "items": [
+        {
+            "id": 1,
+            "meta": {
+                "type": "wagtaildocs.Document",
+                "detail_url": "http://127.0.0.1:8000/api/v2/documents/1/",
+                "tags": [],
+                "download_url": "http://127.0.0.1:8000/documents/1/price-list-api.txt"
+            },
+            "title": "Bakery price list"
+        }
+    ]
+}

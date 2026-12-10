@@ -1,0 +1,16 @@
+{
+  "observed": "rules",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "subpage_types": [],
+    "allowed_subpage_models": [],
+    "creatable_subpage_models": [],
+    "can_create_standard_page_here": false
+  }
+}

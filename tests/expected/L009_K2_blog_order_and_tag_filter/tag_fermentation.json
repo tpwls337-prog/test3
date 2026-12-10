@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/tags/fermentation",
+    "data": null,
+    "host": null,
+    "follow": true,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [
+    [
+      "/blog/tags/fermentation/",
+      301
+    ]
+  ],
+  "body_sha256": "1833cf48f410bd76955922e8e97b7f462d6a4c294663676c40e86e9bd3795437",
+  "body_file": "tag_fermentation.body.html"
+}

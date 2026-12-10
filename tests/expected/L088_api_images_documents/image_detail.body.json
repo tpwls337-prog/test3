@@ -1,0 +1,12 @@
+{
+    "id": 9,
+    "meta": {
+        "type": "wagtailimages.Image",
+        "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+        "tags": [],
+        "download_url": "/media/original_images/breads1.jpg"
+    },
+    "title": "Breads 1",
+    "width": 1080,
+    "height": 831
+}

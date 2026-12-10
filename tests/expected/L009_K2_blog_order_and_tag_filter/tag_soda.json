@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/tags/soda",
+    "data": null,
+    "host": null,
+    "follow": true,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [
+    [
+      "/blog/tags/soda/",
+      301
+    ]
+  ],
+  "body_sha256": "9117b4035915c7920bb7a7c62befdf83166d71ce6f0e926375132217bd55ff46",
+  "body_file": "tag_soda.body.html"
+}

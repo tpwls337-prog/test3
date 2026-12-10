@@ -1,0 +1,19 @@
+{
+    "meta": {
+        "total_count": 1
+    },
+    "items": [
+        {
+            "id": 80,
+            "meta": {
+                "type": "base.HomePage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/80/",
+                "html_url": "http://127.0.0.1:8000/",
+                "slug": "home-de",
+                "first_published_at": "2022-04-11T12:00:00Z",
+                "locale": "de"
+            },
+            "title": "Welcome to the Wagtail Bakery!"
+        }
+    ]
+}

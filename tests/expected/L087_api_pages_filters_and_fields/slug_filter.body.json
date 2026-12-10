@@ -1,0 +1,19 @@
+{
+    "meta": {
+        "total_count": 1
+    },
+    "items": [
+        {
+            "id": 35,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/35/",
+                "html_url": "http://127.0.0.1:8000/breads/anpan/",
+                "slug": "anpan",
+                "first_published_at": "2019-02-10T13:00:21.931000Z",
+                "locale": "en"
+            },
+            "title": "Anpan"
+        }
+    ]
+}

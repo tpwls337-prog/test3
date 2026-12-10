@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v2/pages/?child_of=61",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "redirects": [],
+  "body_sha256": "1c135a148baefc9355397869bd8b84d716db6e9c57928769587f7838d89398fa",
+  "body_file": "child_of_blog.body.json"
+}

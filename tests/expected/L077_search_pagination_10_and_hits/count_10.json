@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/search/?q=zebra",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "36e3f42f5cb708518c11c3a2beb6b66fe93aca0a05bb1bbcb2ab9b6be0704c07",
+  "body_file": "count_10.body.html"
+}

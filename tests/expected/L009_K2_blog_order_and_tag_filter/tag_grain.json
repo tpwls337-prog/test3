@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/tags/grain",
+    "data": null,
+    "host": null,
+    "follow": true,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [
+    [
+      "/blog/tags/grain/",
+      301
+    ]
+  ],
+  "body_sha256": "f50afbcec0ca7f311dda942ef69453584bd9026ffdbec56f295b306d35166b41",
+  "body_file": "tag_grain.body.html"
+}

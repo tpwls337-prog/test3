@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/sitemap.xml",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/xml"
+  },
+  "redirects": [],
+  "body_sha256": "e0bb65d1625655bed83ced9b27a9bdffe8b1e2eb008e93e4e741cc965afa6565",
+  "body_file": "sitemap.body.xml"
+}

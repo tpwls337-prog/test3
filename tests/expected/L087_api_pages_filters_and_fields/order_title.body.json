@@ -1,0 +1,67 @@
+{
+    "meta": {
+        "total_count": 30
+    },
+    "items": [
+        {
+            "id": 76,
+            "meta": {
+                "type": "base.StandardPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/76/",
+                "html_url": "http://127.0.0.1:8000/about/",
+                "slug": "about",
+                "first_published_at": "2019-03-17T07:03:16.637000Z",
+                "locale": "en"
+            },
+            "title": "About"
+        },
+        {
+            "id": 79,
+            "meta": {
+                "type": "locations.LocationPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/79/",
+                "html_url": "http://127.0.0.1:8000/locations/akranes/",
+                "slug": "akranes",
+                "first_published_at": "2019-02-11T23:10:22.386000Z",
+                "locale": "en"
+            },
+            "title": "Akranes"
+        },
+        {
+            "id": 34,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+                "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+                "slug": "anadama-bread",
+                "first_published_at": "2019-02-10T13:00:21.882000Z",
+                "locale": "en"
+            },
+            "title": "Anadama"
+        },
+        {
+            "id": 35,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/35/",
+                "html_url": "http://127.0.0.1:8000/breads/anpan/",
+                "slug": "anpan",
+                "first_published_at": "2019-02-10T13:00:21.931000Z",
+                "locale": "en"
+            },
+            "title": "Anpan"
+        },
+        {
+            "id": 36,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/36/",
+                "html_url": "http://127.0.0.1:8000/breads/appam-hoppers/",
+                "slug": "appam-hoppers",
+                "first_published_at": "2019-02-10T13:00:21.980000Z",
+                "locale": "en"
+            },
+            "title": "Appam"
+        }
+    ]
+}

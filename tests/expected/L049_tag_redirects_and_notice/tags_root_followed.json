@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/tags/",
+    "data": null,
+    "host": null,
+    "follow": true,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [
+    [
+      "/blog/",
+      302
+    ]
+  ],
+  "body_sha256": "ecdf90e96550fdbfea999b934b4682e32bb52ce648a89eb85c54a382b65a2287",
+  "body_file": "tags_root_followed.body.html"
+}

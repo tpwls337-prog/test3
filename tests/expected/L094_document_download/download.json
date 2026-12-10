@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/documents/1/price-list-download.txt",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/plain",
+    "Content-Disposition": "attachment; filename=\"price-list-download.txt\""
+  },
+  "redirects": [],
+  "body_sha256": "db481746e7498632340dff7893f176c45f01c00bd388e20a85209ef612833fe4",
+  "body_file": "download.body.txt"
+}

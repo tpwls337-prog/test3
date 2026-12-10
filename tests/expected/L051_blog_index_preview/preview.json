@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/admin/pages/61/view_draft/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "7db8ea98d6d352725e6850dbf9b56e8a2fbdf1b4e8d5ff325aeef43e162662c2",
+  "body_file": "preview.body.html"
+}

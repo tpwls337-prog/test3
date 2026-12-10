@@ -1,0 +1,44 @@
+{
+  "observed": "saved_and_sent",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "submissions": [
+      [
+        "/home/contact-us/",
+        {
+          "purpose": "Feedback",
+          "subject": "What's up?",
+          "body": "Love what you guys are doing with the site so far.",
+          "your_name": "Scot Hacker",
+          "your_email": "shacker@birdhouse.org"
+        }
+      ],
+      [
+        "/home/contact-us/",
+        {
+          "subject": "Hello",
+          "your_name": "Test User",
+          "your_email": "test@example.com",
+          "purpose": "Question",
+          "body": "Do you bake rye on Sundays?"
+        }
+      ]
+    ],
+    "mail": [
+      {
+        "subject": "Contact message from Wagtail Demo site",
+        "from": "you@example.com",
+        "to": [
+          "us@example.com"
+        ],
+        "body": "Subject: Hello\nYour Name: Test User\nYour Email: test@example.com\nPurpose: Question\nBody: Do you bake rye on Sundays?"
+      }
+    ]
+  }
+}

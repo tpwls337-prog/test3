@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/joy-baking-soda/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "38a91f23cdc972d0c02d43638d5c08bf416e42dde9eed4b3276db03872651010",
+  "body_file": "joy-baking-soda.body.html"
+}

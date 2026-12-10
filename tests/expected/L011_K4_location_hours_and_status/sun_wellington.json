@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/locations/wellington/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-17T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "829c806c91e1cfe551092138847f442fc927b68907e281d327a9e8b460181f4d",
+  "body_file": "sun_wellington.body.html"
+}

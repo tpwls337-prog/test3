@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/search/?q=kerala",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "915bf7d71d76da3a12712c1876cd2ac5cd372b8bdcf079e35014f6365a3a37b9",
+  "body_file": "kerala.body.html"
+}

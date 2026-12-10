@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v2/pages/?order=-id&limit=5",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "redirects": [],
+  "body_sha256": "cef81315249b8a26cd3d66b24fec71ce10b32e04ed6fbf1f8aa13bbf5da2307b",
+  "body_file": "order_minus_id.body.json"
+}

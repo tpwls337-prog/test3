@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/search/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "ba450636a69f2e4ab355f78c778e2b8bb8abf99b92461e976305744ba75712c2",
+  "body_file": "no_query.body.html"
+}

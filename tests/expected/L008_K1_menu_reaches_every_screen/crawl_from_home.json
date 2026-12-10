@@ -1,0 +1,1304 @@
+{
+  "observed": "crawl_from_home",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Home",
+      "h1": [
+        "Welcome to the Wagtail Bakery!"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/about/": {
+      "status": 200,
+      "title": "Wagtail demo bakery About",
+      "h1": [
+        "About"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Wagtail Bakeries Blog",
+      "h1": [
+        "Blog"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/bread-circuses/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bread and Circuses",
+      "h1": [
+        "Bread and Circuses"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/desserts-benefits/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Desserts with Benefits",
+      "h1": [
+        "Desserts with Benefits"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/icelandic-baking/": {
+      "status": 200,
+      "title": "Wagtail demo bakery The Great Icelandic Baking Show",
+      "h1": [
+        "The Great Icelandic Baking Show"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/joy-baking-soda/": {
+      "status": 200,
+      "title": "Wagtail demo bakery The Joy of (Baking) Soda",
+      "h1": [
+        "The Joy of (Baking) Soda"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/sliced-bread/": {
+      "status": 200,
+      "title": "Wagtail demo bakery The Greatest Thing Since Sliced Bread",
+      "h1": [
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/baking": {
+      "status": 301,
+      "location": "/blog/tags/baking/"
+    },
+    "/blog/tags/baking/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/dessert": {
+      "status": 301,
+      "location": "/blog/tags/dessert/"
+    },
+    "/blog/tags/dessert/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/fermentation": {
+      "status": 301,
+      "location": "/blog/tags/fermentation/"
+    },
+    "/blog/tags/fermentation/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/fire": {
+      "status": 301,
+      "location": "/blog/tags/fire/"
+    },
+    "/blog/tags/fire/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/grain": {
+      "status": 301,
+      "location": "/blog/tags/grain/"
+    },
+    "/blog/tags/grain/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/sandwich": {
+      "status": 301,
+      "location": "/blog/tags/sandwich/"
+    },
+    "/blog/tags/sandwich/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/soda": {
+      "status": 301,
+      "location": "/blog/tags/soda/"
+    },
+    "/blog/tags/soda/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/tags/yeast": {
+      "status": 301,
+      "location": "/blog/tags/yeast/"
+    },
+    "/blog/tags/yeast/": {
+      "status": 200,
+      "title": "Wagtail demo bakery",
+      "h1": [
+        ""
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/blog/wild-yeast/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Tracking Wild Yeast",
+      "h1": [
+        "Tracking Wild Yeast"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Breads",
+      "h1": [
+        "Breads"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/anadama-bread/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Anadama",
+      "h1": [
+        "Anadama"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/anpan/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Anpan",
+      "h1": [
+        "Anpan"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/appam-hoppers/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Appam",
+      "h1": [
+        "Appam"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/arepa/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Arepa",
+      "h1": [
+        "Arepa"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bagel/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bagel",
+      "h1": [
+        "Bagel"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Baguette",
+      "h1": [
+        "Baguette"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bammy/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bammy",
+      "h1": [
+        "Bammy"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bazin/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bazin",
+      "h1": [
+        "Bazin"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bhakri/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bhakri",
+      "h1": [
+        "Bhakri"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/black-bread/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Black bread",
+      "h1": [
+        "Black bread"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/breads/bolani/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Bolani",
+      "h1": [
+        "Bolani"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/contact-us/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Contact Us",
+      "h1": [
+        "Contact Us"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/gallery/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Gallery",
+      "h1": [
+        "Gallery"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Locations",
+      "h1": [
+        "Locations",
+        "Akranes",
+        "Hof",
+        "Höfn",
+        "Reykjavik",
+        "Selfoss",
+        "Vik"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/akranes/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Akranes",
+      "h1": [
+        "Akranes"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/hofn/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Höfn",
+      "h1": [
+        "Höfn"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/london/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Vik",
+      "h1": [
+        "Vik"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/new-york/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Hof",
+      "h1": [
+        "Hof"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/reykjavik/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Reykjavik",
+      "h1": [
+        "Reykjavik"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    },
+    "/locations/wellington/": {
+      "status": 200,
+      "title": "Wagtail demo bakery Selfoss",
+      "h1": [
+        "Selfoss"
+      ],
+      "menu": [
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "observed": "demo_reread",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    {
+      "type": "heading_block",
+      "id": "11111111-0000-0000-0000-000000000001",
+      "value": {
+        "heading_text": "Heading two",
+        "size": "h2"
+      }
+    },
+    {
+      "type": "heading_block",
+      "id": "11111111-0000-0000-0000-000000000002",
+      "value": {
+        "heading_text": "Heading three",
+        "size": "h3"
+      }
+    },
+    {
+      "type": "heading_block",
+      "id": "11111111-0000-0000-0000-000000000003",
+      "value": {
+        "heading_text": "Heading four",
+        "size": "h4"
+      }
+    },
+    {
+      "type": "heading_block",
+      "id": "11111111-0000-0000-0000-000000000004",
+      "value": {
+        "heading_text": "Heading without size",
+        "size": ""
+      }
+    },
+    {
+      "type": "paragraph_block",
+      "id": "11111111-0000-0000-0000-000000000005",
+      "value": "<p>Rich <b>bold</b> text with an <a linktype=\"page\" id=\"61\">internal link to the blog</a> and an <a href=\"https://wagtail.org/\">external link</a>.</p><embed alt=\"Embedded bread\" embedtype=\"image\" format=\"left\" id=\"9\"/><p>Second paragraph.</p>"
+    },
+    {
+      "type": "image_block",
+      "id": "11111111-0000-0000-0000-000000000006",
+      "value": {
+        "image": 9,
+        "caption": "Fresh loaves",
+        "attribution": "Bakery photographer"
+      }
+    },
+    {
+      "type": "block_quote",
+      "id": "11111111-0000-0000-0000-000000000007",
+      "value": {
+        "text": "Bread is the warmest, kindest of all words.",
+        "attribute_name": "Mary Berry"
+      }
+    },
+    {
+      "type": "embed_block",
+      "id": "11111111-0000-0000-0000-000000000008",
+      "value": "https://www.youtube.com/watch?v=SGJFWirQ3ks"
+    },
+    {
+      "type": "embed_block",
+      "id": "11111111-0000-0000-0000-000000000009",
+      "value": "https://www.youtube.com/embed/SGJFWirQ3ks"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/search/?q=yeast",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "897087c77e84a38ace0bc6fcc4655532e8badbf12bab7175ecd7c4d59af44631",
+  "body_file": "yeast.body.html"
+}

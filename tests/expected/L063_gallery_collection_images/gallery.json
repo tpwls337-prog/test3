@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/gallery/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "e395270136a689b5cf74b978b9a73bc096951df3df0e2517f905a5e6c8f51827",
+  "body_file": "gallery.body.html"
+}

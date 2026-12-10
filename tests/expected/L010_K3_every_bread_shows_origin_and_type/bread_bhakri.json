@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/breads/bhakri/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "ded083d3bcabbe7a4588807888307b7fd7a711aae7b8a16e01386d12965bf877",
+  "body_file": "bread_bhakri.body.html"
+}

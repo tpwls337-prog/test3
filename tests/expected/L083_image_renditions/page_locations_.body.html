@@ -1,0 +1,340 @@
+
+
+
+    
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>
+        
+            
+                Wagtail demo bakery
+            
+            
+                Locations
+            
+        
+    </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+
+    <!-- Font Awesome Icons -->
+    
+    <link rel="stylesheet" href="/static/wagtailfontawesome/css/fontawesome.css">    
+
+    <!-- Custom Fonts -->
+    <link href="/static/css/font-alegreya.css" rel="stylesheet">
+    <link href="/static/css/font-lato.css" rel="stylesheet">
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="/static/css/main.css">
+
+    <link href="/static/css/font-lora.css" rel="stylesheet" type="text/css">
+    <link href="/static/css/font-open-sans.css" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="/static/js/html5shiv.min.js"></script>
+        <script src="/static/js/respond.min.js"></script>
+    <![endif]-->
+</head>
+
+
+<body class="template-locations-index-page">
+
+
+
+    
+    
+
+<div class="header clearfix" role="banner">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <a href="/" class="logo">The Wagtail Bakery</a>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-label="Mobile menu" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                <form action="/search" method="get" class="search" role="search">
+                    <input name="q" type="text" placeholder="Search the site" aria-label="Search the site" autocomplete="off">
+                    <a href="#" class="search-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451 451"><path d="M447.05 428l-109.6-109.6c29.4-33.8 47.2-77.9 47.2-126.1C384.65 86.2 298.35 0 192.35 0 86.25 0 .05 86.3.05 192.3s86.3 192.3 192.3 192.3c48.2 0 92.3-17.8 126.1-47.2L428.05 447c2.6 2.6 6.1 4 9.5 4s6.9-1.3 9.5-4c5.2-5.2 5.2-13.8 0-19zM26.95 192.3c0-91.2 74.2-165.3 165.3-165.3 91.2 0 165.3 74.2 165.3 165.3s-74.1 165.4-165.3 165.4c-91.1 0-165.3-74.2-165.3-165.4z"></path></svg>
+                    </a>
+                </form>
+
+                
+                    <nav class="collapse navbar-collapse" id="main-navigation" role="navigation" aria-label="Primary site navigation">
+                        <ul class="nav nav-pills">
+                            
+                            
+                            
+
+
+
+  <li class="presentation breads">
+      
+          <a href="/breads/" role="menuitem">Breads</a>
+      
+  </li>
+
+  <li class="presentation locations active">
+      
+          <a href="/locations/" role="menuitem">Locations</a>
+      
+  </li>
+
+  <li class="presentation blog">
+      
+          <a href="/blog/" role="menuitem">Blog</a>
+      
+  </li>
+
+  <li class="presentation gallery">
+      
+          <a href="/gallery/" role="menuitem">Gallery</a>
+      
+  </li>
+
+  <li class="presentation contactus">
+      
+          <a href="/contact-us/" role="menuitem">Contact Us</a>
+      
+  </li>
+
+  <li class="presentation about">
+      
+          <a href="/about/" role="menuitem">About</a>
+      
+  </li>
+
+
+                        </ul>
+                    </nav>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+    
+
+
+
+
+    
+    
+
+
+<nav class="breadcrumb-container" aria-label="breadcrumb" role="navigation">
+  <div class="container">
+      <div class="row">
+          <div class="col-lg-12">
+            
+              <ol class="breadcrumb">
+
+                <li><a href="/"><i class="fa fa-home" aria-hidden="true"></i><span class="hidden" aria-hidden="false">Home</span></a></li>
+                  
+                    
+                      <li class="active" aria-level="2">
+                        Locations
+                      </li>
+                    
+                  
+              </ol>
+            
+          </div>
+      </div>
+  </div>
+</nav>
+
+
+<main role="main">
+    
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Locations</h1>
+            <p>You can find our fine bakeries in friendly cities all over the world.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row no-gutters">
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/akranes/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/Akranes.4487efaa.fill-660x270-c75.jpg" width="660" height="270" alt="Akranes" class="" />
+
+                    <span class="title">Akranes</span>
+
+                </h1></a>
+                    <address>Skagabraut 43,
+300 Akranes,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=64.3214253,-22.0674947" class="btn" target="_blank">Map</a>
+            </div>
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/new-york/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/hof-cornell-university-filter.df5c97ba.fill-660x270-c75.jpg" width="660" height="270" alt="Glacier descending near Hof" class="" />
+
+                    <span class="title">Hof</span>
+
+                </h1></a>
+                    <address>Hof 2,
+Lækjarhús,
+785 Öræfi,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=63.9095213,-16.7093877" class="btn" target="_blank">Map</a>
+            </div>
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/hofn/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/Hofn.2e16d0ba.fill-660x270-c75.jpg" width="660" height="270" alt="Höfn from above" class="" />
+
+                    <span class="title">Höfn</span>
+
+                </h1></a>
+                    <address>Hafnarbraut,
+780 Höfn í Hornafirði,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=64.2518583,-15.2037097" class="btn" target="_blank">Map</a>
+            </div>
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/reykjavik/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-660x270-c75.jpg" width="660" height="270" alt="Image by Sverrir Thorolfsson" class="" />
+
+                    <span class="title">Reykjavik</span>
+
+                </h1></a>
+                    <address>Laugavegur 36,
+101 Reykjavík,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=64.144018, -21.950953" class="btn" target="_blank">Map</a>
+            </div>
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/wellington/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/aevar-gudmundsson-selfoss.2e16d0ba.fill-660x270-c75.jpg" width="660" height="270" alt="Image by Ævar Guðmundsson" class="" />
+
+                    <span class="title">Selfoss</span>
+
+                </h1></a>
+                    <address>Eyravegur,
+800 Selfoss,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=63.9375899, -21.0419085" class="btn" target="_blank">Map</a>
+            </div>
+        
+            <div class="col-md-6 location-list-item">
+                <a href="/locations/london/">
+                <h1 class="location-list-title">
+
+                    
+                    <img src="/media/images/vik.2e16d0ba.fill-660x270-c75.jpg" width="660" height="270" alt="Old buildings above Vik" class="" />
+
+                    <span class="title">Vik</span>
+
+                </h1></a>
+                    <address>Klettsvegi 1,
+870 Vík,
+Iceland</address>
+                    <a href="https://google.com/maps/?q=63.419061,-19.0064982" class="btn" target="_blank">Map</a>
+            </div>
+        
+    </div>
+</div>
+
+</main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        
+
+<div class="container" role="contentinfo">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <ul class="list-inline text-center">
+                <li>
+                    <a href="https://github.com/wagtail/wagtail">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/wagtailcms" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://wagtail.org/" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-link fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+            </ul>
+            
+
+<div class="copyright text-center text-muted" role="note">
+    <p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>"If you read a lot you're well read / If you eat a lot you're well bread."</i></p>
+</div>
+
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    
+    <script src="/static/js/jquery-1.12.4.min.js"></script>
+    <script src="/static/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>

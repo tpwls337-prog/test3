@@ -1,0 +1,108 @@
+{
+  "observed": "media",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    [
+      "breads1|fill-1920x600",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "breads_1|fill-200x200-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "anadama_brea|fill-180x140-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "bean-jam-bun|fill-180x140-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "appam_served|fill-180x140-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "arepa_asada|fill-180x140-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "hof-cornell-|fill-430x210-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "reykjavik-sv|fill-430x210-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "vik|fill-430x210-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "yeast|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "bedouins_mak|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "olandshvedeb|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "bakingsoda|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "sliced|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "bostoncream|fill-430x254-c100",
+      200,
+      "image/jpeg",
+      true
+    ],
+    [
+      "/media/original_images/breads1.jpg",
+      200,
+      "image/jpeg",
+      "5bb5feafbd221bbe43a4d2dc2a02c631f62f09e8f02d8a0a2d27d5d1d92c50ea"
+    ]
+  ]
+}

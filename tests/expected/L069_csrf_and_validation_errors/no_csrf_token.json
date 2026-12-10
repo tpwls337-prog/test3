@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/contact-us/",
+    "data": {
+      "subject": "Hello",
+      "your_name": "Test User",
+      "your_email": "test@example.com",
+      "purpose": "Question",
+      "body": "Do you bake rye on Sundays?"
+    },
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 403,
+  "headers": {
+    "Content-Type": "text/html"
+  },
+  "redirects": [],
+  "body_sha256": "a486c5c5b8e287f472dfb6a791caaad49cf2c7dc2b27818a92951abdfa09e438",
+  "body_file": "no_csrf_token.body.html"
+}

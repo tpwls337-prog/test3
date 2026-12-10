@@ -1,0 +1,55 @@
+{
+    "meta": {
+        "total_count": 30
+    },
+    "items": [
+        {
+            "id": 60,
+            "meta": {
+                "type": "base.HomePage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+                "html_url": "http://127.0.0.1:8000/",
+                "slug": "home",
+                "show_in_menus": false,
+                "seo_title": "Home",
+                "search_description": "",
+                "first_published_at": "2019-02-10T16:24:31.388000Z",
+                "alias_of": null,
+                "locale": "en"
+            },
+            "title": "Welcome to the Wagtail Bakery!"
+        },
+        {
+            "id": 3,
+            "meta": {
+                "type": "breads.BreadsIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+                "html_url": "http://127.0.0.1:8000/breads/",
+                "slug": "breads",
+                "show_in_menus": true,
+                "seo_title": "",
+                "search_description": "",
+                "first_published_at": "2019-02-10T11:34:11.560000Z",
+                "alias_of": null,
+                "locale": "en"
+            },
+            "title": "Breads"
+        },
+        {
+            "id": 34,
+            "meta": {
+                "type": "breads.BreadPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+                "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+                "slug": "anadama-bread",
+                "show_in_menus": false,
+                "seo_title": "",
+                "search_description": "",
+                "first_published_at": "2019-02-10T13:00:21.882000Z",
+                "alias_of": null,
+                "locale": "en"
+            },
+            "title": "Anadama"
+        }
+    ]
+}

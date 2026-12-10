@@ -1,0 +1,25 @@
+{
+    "id": 34,
+    "meta": {
+        "type": "breads.BreadPage",
+        "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+        "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+        "slug": "anadama-bread",
+        "show_in_menus": false,
+        "seo_title": "",
+        "search_description": "",
+        "first_published_at": "2019-02-10T13:00:21.882000Z",
+        "alias_of": null,
+        "parent": {
+            "id": 3,
+            "meta": {
+                "type": "breads.BreadsIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+                "html_url": "http://127.0.0.1:8000/breads/"
+            },
+            "title": "Breads"
+        },
+        "locale": "en"
+    },
+    "title": "Anadama"
+}

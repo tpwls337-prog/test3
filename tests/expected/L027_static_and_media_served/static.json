@@ -1,0 +1,66 @@
+{
+  "observed": "static",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    {
+      "url": "/static/js/jquery-1.12.4.min.js",
+      "status": 200,
+      "type": "application/javascript",
+      "sha256": "668b046d12db350ccba6728890476b3efee53b2f42dbb84743e5e9f1ae0cc404"
+    },
+    {
+      "url": "/static/js/bootstrap.min.js",
+      "status": 200,
+      "type": "application/javascript",
+      "sha256": "53964478a7c634e8dad34ecc303dd8048d00dce4993906de1bacf67f663486ef"
+    },
+    {
+      "url": "/static/css/bootstrap.min.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "f75e846cc83bd11432f4b1e21a45f31bc85283d11d372f7b19accd1bf6a2635c"
+    },
+    {
+      "url": "/static/wagtailfontawesome/css/fontawesome.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "81acd9fac4c1fc700f3c0b11026a7d92dc4be1afb80122453ba3ab7327a0006a"
+    },
+    {
+      "url": "/static/css/font-alegreya.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "c96ba9107cea52dfb73cfbf73ec755822955179806ec50a53b2c4fce56c29181"
+    },
+    {
+      "url": "/static/css/font-lato.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "cfeefe44688b4ee0d01a2d2629f10cea3752cc06f22e7773d75802fbd4c2eeb9"
+    },
+    {
+      "url": "/static/css/main.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "cd16a35357324fbeee1b925f94397393dd181d91e311a29b98c7b758c033d332"
+    },
+    {
+      "url": "/static/css/font-lora.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "9b6ef60833eea9aa75561c244940438416779ee4fee2d5ea950c92681c611b98"
+    },
+    {
+      "url": "/static/css/font-open-sans.css",
+      "status": 200,
+      "type": "text/css",
+      "sha256": "89c7738d5d05e820c37da7652dcabb50802800d222be2f0cab11b8d008208066"
+    }
+  ]
+}

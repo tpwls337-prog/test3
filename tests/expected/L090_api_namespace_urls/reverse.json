@@ -1,0 +1,40 @@
+{
+  "observed": "reverse",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    [
+      "wagtailapi:pages:listing",
+      "/api/v2/pages/"
+    ],
+    [
+      "wagtailapi:pages:detail",
+      "/api/v2/pages/60/"
+    ],
+    [
+      "wagtailapi:pages:find",
+      "/api/v2/pages/find/"
+    ],
+    [
+      "wagtailapi:images:listing",
+      "/api/v2/images/"
+    ],
+    [
+      "wagtailapi:images:detail",
+      "/api/v2/images/9/"
+    ],
+    [
+      "wagtailapi:documents:listing",
+      "/api/v2/documents/"
+    ],
+    [
+      "wagtailapi:documents:detail",
+      "/api/v2/documents/1/"
+    ]
+  ]
+}

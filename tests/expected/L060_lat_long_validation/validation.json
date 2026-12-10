@@ -1,0 +1,73 @@
+{
+  "observed": "validation",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    [
+      "64.144367, -21.939182",
+      "ok"
+    ],
+    [
+      "64.144367,-21.939182",
+      "ok"
+    ],
+    [
+      "-1,2",
+      "ok"
+    ],
+    [
+      "64,-21",
+      "ok"
+    ],
+    [
+      "64.144367",
+      [
+        "invalid_lat_long"
+      ],
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ]
+    ],
+    [
+      "abc, def",
+      [
+        "invalid_lat_long"
+      ],
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ]
+    ],
+    [
+      "64.1, -21.9, 3",
+      [
+        "invalid_lat_long"
+      ],
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ]
+    ],
+    [
+      " 64.1,-21.9",
+      [
+        "invalid_lat_long"
+      ],
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ]
+    ],
+    [
+      "64.1 ,-21.9",
+      [
+        "invalid_lat_long"
+      ],
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ]
+    ]
+  ]
+}

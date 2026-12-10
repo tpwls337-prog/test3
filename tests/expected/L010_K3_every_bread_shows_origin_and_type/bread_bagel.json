@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/breads/bagel/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "f71f98e62a6e471be88117c1ff0cd69b44d56aeae206946d6ac8f274b6110612",
+  "body_file": "bread_bagel.body.html"
+}

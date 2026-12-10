@@ -1,0 +1,28 @@
+{
+  "observed": "counts",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "pages": 31,
+    "images": 37,
+    "documents": 0,
+    "collections": 4,
+    "people": 4,
+    "footer_text": 1,
+    "countries": 25,
+    "bread_types": 18,
+    "bread_ingredients": 5,
+    "tags": 13,
+    "blog_page_tags": 12,
+    "blog_authors": 8,
+    "opening_hours": 42,
+    "sites": 1,
+    "form_submissions": 1,
+    "search_queries": 3
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "observed": "intro",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "FormPage_has_intro": false,
+    "blocks_before_form": [
+      [
+        "h1",
+        "Contact Us"
+      ],
+      [
+        "text",
+        "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site."
+      ],
+      [
+        "text",
+        "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email."
+      ]
+    ]
+  }
+}

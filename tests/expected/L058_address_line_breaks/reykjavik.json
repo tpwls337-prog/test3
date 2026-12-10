@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/locations/reykjavik/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "875bf93574cb5ae4dae39eb9076d43a29cd65bce3a2b0ad856f7d41b5c8c141c",
+  "body_file": "reykjavik.body.html"
+}

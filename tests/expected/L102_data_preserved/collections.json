@@ -1,0 +1,28 @@
+{
+  "observed": "collections",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    [
+      "0001",
+      "Root"
+    ],
+    [
+      "00010001",
+      "Bakeries"
+    ],
+    [
+      "00010002",
+      "BreadPage Images"
+    ],
+    [
+      "00010003",
+      "Other"
+    ]
+  ]
+}

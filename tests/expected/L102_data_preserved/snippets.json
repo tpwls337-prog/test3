@@ -1,0 +1,95 @@
+{
+  "observed": "snippets",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": {
+    "people": [
+      [
+        "Roberta",
+        "Johnson",
+        "Editorial Manager",
+        8
+      ],
+      [
+        "Olivia",
+        "Ava",
+        "Director",
+        52
+      ],
+      [
+        "Lightnin'",
+        "Hopkins",
+        "Designer",
+        53
+      ],
+      [
+        "Muddy",
+        "Waters",
+        "Assistant Editor",
+        51
+      ]
+    ],
+    "footer_text": [
+      "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+    ],
+    "countries": [
+      "Egypt",
+      "Slovenia",
+      "United States (New England)",
+      "Japan",
+      "India (Kerala)\nSri Lanka",
+      "South America (Northern)",
+      "China (Northwestern Yunnan, Naxi people)",
+      "Polish/Ashkenazi Jewish",
+      "France",
+      "Tibet (Central)",
+      "Jamaica",
+      "Scandinavia",
+      "United Kingdom (Scotland)",
+      "United Kingdom (Wales)",
+      "Iran\nAfghanistan (northwestern)",
+      "Ireland",
+      "Italy",
+      "Libya",
+      "Turkey",
+      "North America",
+      "India\nPakistan",
+      "Poland",
+      "China",
+      "Afghanistan",
+      "Portugal (Madeira)"
+    ],
+    "bread_types": [
+      "asdf",
+      "Flatbread",
+      "Buckwheat bread",
+      "Yeast bread",
+      "Sweet bun",
+      "Varies widely",
+      "Cornbread",
+      "Various thick, round breads",
+      "Sweet bread",
+      "Fruit bread",
+      "Unleavened bread",
+      "Quick or yeast bread",
+      "Waffle",
+      "Unleavened Flatbread",
+      "Yeast bread or unleavened",
+      "Rye bread",
+      "Bun",
+      "Pancake"
+    ],
+    "bread_ingredients": [
+      "Yeast",
+      "Flour",
+      "Water",
+      "Cinnamon",
+      "Salt"
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "observed": "images",
+  "frozen_time": "2022-04-11T12:00:00",
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "value": [
+    [
+      8,
+      "Roberta Johnson",
+      "roberta_johnson.jpeg",
+      300,
+      282,
+      "Other",
+      "73db89dab25c0d3b1f8fc208409e8235b4e4783e9ff73f1eaae78caaf2e9bdd5"
+    ],
+    [
+      9,
+      "Breads 1",
+      "breads1.jpg",
+      1080,
+      831,
+      "Bakeries",
+      "5bb5feafbd221bbe43a4d2dc2a02c631f62f09e8f02d8a0a2d27d5d1d92c50ea"
+    ],
+    [
+      10,
+      "Breads 2",
+      "breads2.jpg",
+      1080,
+      1151,
+      "Bakeries",
+      "393934fc028d33ddf6592efe69c39954662357e6e5ae4dec4fd45560fccdc137"
+    ],
+    [
+      11,
+      "Breads 3",
+      "breads3.jpg",
+      1080,
+      1080,
+      "Bakeries",
+      "0d826f67d5296a044f40f736afc01008e46390085f2f5165e28c101309c3053c"
+    ],
+    [
+      12,
+      "Breads 4",
+      "breads4.jpg",
+      1080,
+      1240,
+      "Bakeries",
+      "0cb94aa555a251037438f88f1d1ee1c85c8765cb48bfba678326835e5b22efe0"
+    ],
+    [
+      14,
+      "Breads 5",
+      "bread5.jpg",
+      800,
+      600,
+      "Bakeries",
+      "ae3c3e8d28882bdce533887d23b6ce3f449aa96e52d505aefd6bf2e8bd4f7915"
+    ],
+    [
+      15,
+      "Breads 6",
+      "bread6.jpg",
+      1008,
+      756,
+      "Bakeries",
+      "1d371fb61eb2780096c98c97abe02a43e7d6665b54337dbc6a8fe99ce808172c"
+    ],
+    [
+      21,
+      "Yeast",
+      "yeast.jpg",
+      1024,
+      682,
+      "Bakeries",
+      "bcd07d754b93e28116cba817318f040c9962d44e47b0885d892e46b088ab5b99"
+    ],
+    [
+      22,
+      "Bedouins",
+      "Bedouins_making_bread.jpg",
+      1000,
+      669,
+      "Bakeries",
+      "5e8e6e943a31c3b46860177767128de0f176086aeec7e050aa5a779fc407c221"
+    ],
+    [
+      23,
+      "Ølandshvedebrød",
+      "Olandshvedebrod_6082070226.jpg",
+      1000,
+      664,
+      "Bakeries",
+      "a09fa2efb9a29d2c0de9194296c5e50f82d1a16ccb32a92a6d396bc74268c65d"
+    ],
+    [
+      24,
+      "Soda Bread",
+      "soda_bread.jpg",
+      733,
+      481,
+      "Bakeries",
+      "86bbd8ef1fa3adbd97e197cc87e17e64bf85373413d43e032278f164ad341802"
+    ],
+    [
+      25,
+      "Sandwich Bread",
+      "sliced.jpg",
+      1024,
+      677,
+      "Bakeries",
+      "6f84ff76056df977b9623a0b30493d7e1eacf6e35146584420a7b512e7e2c034"
+    ],
+    [
+      26,
+      "Anadama_bread",
+      "Anadama_bread_1.jpg",
+      1200,
+      800,
+      "BreadPage Images",
+      "0e67d7ea19f03e4d400e38f283a009d2e9f23c862fe71ab9ef0104bc1cfdc595"
+    ],
+    [
+      28,
+      "Appam",
+      "Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+      1200,
+      541,
+      "BreadPage Images",
+      "3043b4a8626faebd0997c9b557d220b71603fc73563223491aa9e9decb642043"
+    ],
+    [
+      29,
+      "Arepa",
+      "Arepa_asada.JPG",
+      1200,
+      900,
+      "BreadPage Images",
+      "ad9ff8792ed59bba823381b9e3a00d86a9ee767612429bf14e31184dd200ae73"
+    ],
+    [
+      30,
+      "Bagel",
+      "Bagel.jpg",
+      1200,
+      1038,
+      "BreadPage Images",
+      "ff01325b5f91756cc1b20f6d40dad0acc2890117721a4f9084783a16d75bbaa5"
+    ],
+    [
+      31,
+      "Baguette",
+      "Baguette_de_pain_WikiCheese_Lausanne.jpg",
+      1200,
+      583,
+      "BreadPage Images",
+      "80742af34817fe4c43aea5e4324309a9a5da06b2146e0bfd3e252f5b83933531"
+    ],
+    [
+      32,
+      "Bammies",
+      "Bammies.jpg",
+      1200,
+      1078,
+      "BreadPage Images",
+      "618a9c098e6e8aaf9bc1271bd35db09bf11dd8a71e1cc6b64a4ed422bc1f9da3"
+    ],
+    [
+      33,
+      "Bazin",
+      "Bazin.jpg",
+      1200,
+      900,
+      "BreadPage Images",
+      "c1b527cb6c5af55947c65a3ab8085d1ac26eb44cd92e1c089edb3bd455c5085d"
+    ],
+    [
+      34,
+      "Bunanpankatori",
+      "Bean-jam-bunanpankatori-cityjapan.JPG",
+      800,
+      640,
+      "BreadPage Images",
+      "61d30d37ffa4b5c56fd7c278f52b305b5a4bc82801efeaf8c5e5f28425cfe65e"
+    ],
+    [
+      35,
+      "Belgian Waffle",
+      "Belgische_waffeln.jpg",
+      1200,
+      910,
+      "BreadPage Images",
+      "2c405d6e652f3aedd75d91f5a245a09331d726764717412c154dbd4bf1fe29b3"
+    ],
+    [
+      36,
+      "Afghan Bolani",
+      "Bolani_Afghan_bread_01.jpg",
+      1280,
+      960,
+      "BreadPage Images",
+      "48e0f88395cdcd1909474c87489fc756af1ec5f256a6d47ffce06d5dfdf41f81"
+    ],
+    [
+      37,
+      "Misc Breads",
+      "Breads_1.jpg",
+      1200,
+      796,
+      "BreadPage Images",
+      "b055d5233beb4c92ffa6e2fc3ae0ae73fafe70e23590abb8e5c8c9f77192e937"
+    ],
+    [
+      39,
+      "Rye Bread",
+      "Sourdough_rye_with_walnuts.jpg",
+      1200,
+      773,
+      "BreadPage Images",
+      "8ad5b6f0c8c549422094152540a568a3484dab9ef84a14952a108c86dc1e419a"
+    ],
+    [
+      40,
+      "Bhakri",
+      "Bhakri_1.jpg",
+      1200,
+      900,
+      "BreadPage Images",
+      "7d3c8190ade2de25b015f7fc03412bc275526fc505d7c9e5cc954d929a4d3dce"
+    ],
+    [
+      41,
+      "Sprint Crew",
+      "sprint_crew.jpg",
+      1000,
+      750,
+      "Other",
+      "58eafdc90385ab70dc1c60a8a52a7487841a14a27ae1ab5bfe07dce52077ea26"
+    ],
+    [
+      42,
+      "Baking Soda",
+      "bakingsoda.jpg",
+      1024,
+      678,
+      "Other",
+      "867daa2846c43ad03e75417b116421c832aee8514d0d6ffa0af231a3a09772d4"
+    ],
+    [
+      43,
+      "Boston Cream Pie",
+      "bostoncream.jpg",
+      1024,
+      683,
+      "Other",
+      "ee5f3fa59b8f70be30989c91c3de07b9860ebf040a893556a2934e23120caf6a"
+    ],
+    [
+      44,
+      "Image by Ævar Guðmundsson",
+      "aevar-gudmundsson-selfoss.jpg",
+      1400,
+      932,
+      "Root",
+      "6783506d25070aaba3272226fe6163e27ac0e667ad61307337965691b2f4820d"
+    ],
+    [
+      45,
+      "Image by Sverrir Thorolfsson",
+      "reykjavik-sverrir-thorolfsson.jpg",
+      992,
+      971,
+      "Root",
+      "2be42dc2628d263b1decc96d836fcf27f1bd2ba030eebc19005c031e47873d55"
+    ],
+    [
+      46,
+      "Glacier descending near Hof",
+      "hof-cornell-university-filter.jpg",
+      1200,
+      948,
+      "Root",
+      "e63018a6dc247a8488f1a33173532988bd660dca69c9667798b30841eba5862e"
+    ],
+    [
+      47,
+      "Old buildings above Vik",
+      "vik.jpg",
+      1400,
+      981,
+      "Root",
+      "f272b41cd9834c2d5b6dd22ed7bdd8b6a81e2e2bf532908d7790589a7e465766"
+    ],
+    [
+      48,
+      "Höfn from above",
+      "Hofn.jpg",
+      1200,
+      800,
+      "Root",
+      "70009546a3ee08c596bacc86788528560eb0dfed7e4b6244d6c22cf3ba5eb80e"
+    ],
+    [
+      49,
+      "Akranes",
+      "Akranes.jpg",
+      1200,
+      800,
+      "Root",
+      "b190f08c477085b1683945c12ecc44ae06c47fc250301fd58700061836d675ed"
+    ],
+    [
+      51,
+      "Muddy Waters",
+      "muddy_waters_hUPkmSW.jpg",
+      611,
+      672,
+      "Other",
+      "492f5f2cc26715ae0f0391ba0a8b0512e4b27d5fe3dda804ecee84177843b740"
+    ],
+    [
+      52,
+      "Olivia Ava",
+      "olivia_ava.jpeg",
+      300,
+      294,
+      "Other",
+      "6498de896e74b3574907bf01711a64935c881f5441d1b09261ea8db9dc35cb40"
+    ],
+    [
+      53,
+      "Lightnin' Hopkins",
+      "lightnin_hopkins.jpg",
+      150,
+      162,
+      "Other",
+      "03ef4e46c3fa3088408a3ea88537e34ec331b98294393149f3e1cc9b37e3f6dc"
+    ]
+  ]
+}

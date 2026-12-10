@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "total_count": 6
+    },
+    "items": [
+        {
+            "id": 3,
+            "meta": {
+                "type": "breads.BreadsIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+                "html_url": "http://127.0.0.1:8000/breads/",
+                "slug": "breads",
+                "first_published_at": "2019-02-10T11:34:11.560000Z",
+                "locale": "en"
+            },
+            "title": "Breads"
+        },
+        {
+            "id": 63,
+            "meta": {
+                "type": "locations.LocationsIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+                "html_url": "http://127.0.0.1:8000/locations/",
+                "slug": "locations",
+                "first_published_at": "2019-02-10T16:39:04.527000Z",
+                "locale": "en"
+            },
+            "title": "Locations"
+        },
+        {
+            "id": 61,
+            "meta": {
+                "type": "blog.BlogIndexPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+                "html_url": "http://127.0.0.1:8000/blog/",
+                "slug": "blog",
+                "first_published_at": "2019-02-10T16:25:47.179000Z",
+                "locale": "en"
+            },
+            "title": "Blog"
+        },
+        {
+            "id": 70,
+            "meta": {
+                "type": "base.GalleryPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/70/",
+                "html_url": "http://127.0.0.1:8000/gallery/",
+                "slug": "gallery",
+                "first_published_at": "2019-02-17T07:51:47.230000Z",
+                "locale": "en"
+            },
+            "title": "Gallery"
+        },
+        {
+            "id": 69,
+            "meta": {
+                "type": "base.FormPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/69/",
+                "html_url": "http://127.0.0.1:8000/contact-us/",
+                "slug": "contact-us",
+                "first_published_at": "2019-02-15T16:55:56.085000Z",
+                "locale": "en"
+            },
+            "title": "Contact Us"
+        },
+        {
+            "id": 76,
+            "meta": {
+                "type": "base.StandardPage",
+                "detail_url": "http://127.0.0.1:8000/api/v2/pages/76/",
+                "html_url": "http://127.0.0.1:8000/about/",
+                "slug": "about",
+                "first_published_at": "2019-03-17T07:03:16.637000Z",
+                "locale": "en"
+            },
+            "title": "About"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/blog/tags/fire",
+    "data": null,
+    "host": null,
+    "follow": true,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [
+    [
+      "/blog/tags/fire/",
+      301
+    ]
+  ],
+  "body_sha256": "f33c6a758f13505d146dbcedaad3ff583cf73d2cf907ac18a32af795839be4b5",
+  "body_file": "tag_fire.body.html"
+}

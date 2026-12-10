@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/breads/baguette-french-stick-french-bread/",
+    "data": null,
+    "host": null,
+    "follow": false,
+    "frozen_time": "2022-04-11T12:00:00"
+  },
+  "captured_with": {
+    "python": "3.10.22",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "app_code": "legacy-start (e6ce35a)"
+  },
+  "status": 200,
+  "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "redirects": [],
+  "body_sha256": "8333b588952ec1164a89f2c8000f4abcf508f4de157ec89bd9a89a20677827f0",
+  "body_file": "bread_baguette-french-stick-french-bread.body.html"
+}

@@ -1,0 +1,410 @@
+
+
+
+    
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>
+        
+            
+                Wagtail demo bakery
+            
+            
+                Hof
+            
+        
+    </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+
+    <!-- Font Awesome Icons -->
+    
+    <link rel="stylesheet" href="/static/wagtailfontawesome/css/fontawesome.css">    
+
+    <!-- Custom Fonts -->
+    <link href="/static/css/font-alegreya.css" rel="stylesheet">
+    <link href="/static/css/font-lato.css" rel="stylesheet">
+
+    <!-- Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="/static/css/main.css">
+
+    <link href="/static/css/font-lora.css" rel="stylesheet" type="text/css">
+    <link href="/static/css/font-open-sans.css" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="/static/js/html5shiv.min.js"></script>
+        <script src="/static/js/respond.min.js"></script>
+    <![endif]-->
+</head>
+
+
+<body class="template-location-page">
+
+
+
+    
+    
+
+<div class="header clearfix" role="banner">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <a href="/" class="logo">The Wagtail Bakery</a>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-navigation" aria-label="Mobile menu" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                <form action="/search" method="get" class="search" role="search">
+                    <input name="q" type="text" placeholder="Search the site" aria-label="Search the site" autocomplete="off">
+                    <a href="#" class="search-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451 451"><path d="M447.05 428l-109.6-109.6c29.4-33.8 47.2-77.9 47.2-126.1C384.65 86.2 298.35 0 192.35 0 86.25 0 .05 86.3.05 192.3s86.3 192.3 192.3 192.3c48.2 0 92.3-17.8 126.1-47.2L428.05 447c2.6 2.6 6.1 4 9.5 4s6.9-1.3 9.5-4c5.2-5.2 5.2-13.8 0-19zM26.95 192.3c0-91.2 74.2-165.3 165.3-165.3 91.2 0 165.3 74.2 165.3 165.3s-74.1 165.4-165.3 165.4c-91.1 0-165.3-74.2-165.3-165.4z"></path></svg>
+                    </a>
+                </form>
+
+                
+                    <nav class="collapse navbar-collapse" id="main-navigation" role="navigation" aria-label="Primary site navigation">
+                        <ul class="nav nav-pills">
+                            
+                            
+                            
+
+
+
+  <li class="presentation breads">
+      
+          <a href="/breads/" role="menuitem">Breads</a>
+      
+  </li>
+
+  <li class="presentation locations active">
+      
+          <a href="/locations/" role="menuitem">Locations</a>
+      
+  </li>
+
+  <li class="presentation blog">
+      
+          <a href="/blog/" role="menuitem">Blog</a>
+      
+  </li>
+
+  <li class="presentation gallery">
+      
+          <a href="/gallery/" role="menuitem">Gallery</a>
+      
+  </li>
+
+  <li class="presentation contactus">
+      
+          <a href="/contact-us/" role="menuitem">Contact Us</a>
+      
+  </li>
+
+  <li class="presentation about">
+      
+          <a href="/about/" role="menuitem">About</a>
+      
+  </li>
+
+
+                        </ul>
+                    </nav>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+    <style>
+        /* Following two selectors needed for Google map embed */
+        #map {
+            height: 100%;
+        }
+    </style>
+
+
+
+    
+
+
+
+
+    
+    
+
+
+<nav class="breadcrumb-container" aria-label="breadcrumb" role="navigation">
+  <div class="container">
+      <div class="row">
+          <div class="col-lg-12">
+            
+              <ol class="breadcrumb">
+
+                <li><a href="/"><i class="fa fa-home" aria-hidden="true"></i><span class="hidden" aria-hidden="false">Home</span></a></li>
+                  
+                    
+                      <li><a href="/locations/" aria-level="1">Locations</a></li>  
+                    
+                  
+                    
+                      <li class="active" aria-level="3">
+                        Hof
+                      </li>
+                    
+                  
+              </ol>
+            
+          </div>
+      </div>
+  </div>
+</nav>
+
+
+<main role="main">
+    
+    
+    <div class="container-fluid hero" style="background-image:url('/media/images/hof-cornell-university-filter.df5c97ba.fill-1920x600.jpg')">
+        <div class="hero-gradient-mask"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-7">
+                        <h1>Hof</h1>
+                        <p class="stand-first">
+                            
+                                Sorry, this location is currently closed
+                            
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <div class="row">
+                    
+                        <div class="intro col-md-7"><p>Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer.</p></div>
+                    
+
+                    
+                        <div class="col-md-4 col-md-offset-1 location-opening">
+                        <h3>Opening hours</h3>
+                        
+                            <time itemprop="openingHours" datetime="MON: 08:00 - 18:00 UTC" class="location-time">
+                            <span class="day">MON</span>:
+                            <span class="hours">
+                                
+                                
+                                    8 a.m.
+                                 -
+                                
+                                    6 p.m.
+                                
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="TUES: 08:00 - 20:00 UTC" class="location-time">
+                            <span class="day">TUES</span>:
+                            <span class="hours">
+                                
+                                
+                                    8 a.m.
+                                 -
+                                
+                                    8 p.m.
+                                
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="WED: 08:00 - 20:00 UTC" class="location-time">
+                            <span class="day">WED</span>:
+                            <span class="hours">
+                                
+                                
+                                    8 a.m.
+                                 -
+                                
+                                    8 p.m.
+                                
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="THUR: 08:00 - 17:00 UTC" class="location-time">
+                            <span class="day">THUR</span>:
+                            <span class="hours">
+                                
+                                
+                                    8 a.m.
+                                 -
+                                
+                                    5 p.m.
+                                
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="FRI: 08:00 - 17:00 UTC" class="location-time">
+                            <span class="day">FRI</span>:
+                            <span class="hours">
+                                
+                                
+                                    8 a.m.
+                                 -
+                                
+                                    5 p.m.
+                                
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="SAT: -- - -- UTC" class="location-time">
+                            <span class="day">SAT</span>:
+                            <span class="hours">
+                                
+                                    Closed
+                                
+                                </span></time>
+                        
+                            <time itemprop="openingHours" datetime="SUN: -- - -- UTC" class="location-time">
+                            <span class="day">SUN</span>:
+                            <span class="hours">
+                                
+                                    Closed
+                                
+                                </span></time>
+                        
+                        </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-flex">
+            <div class="row">
+                <div class="col-md-2 col-md-offset-5 location-address">
+                    <h3>Address</h3>
+                    <address><p>Hof 2,<br>Lækjarhús,<br>785 Öræfi,<br>Iceland</p></address>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div id="map" class="maps embed-container"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 location-body">
+                    <div class="block-paragraph_block"><p><br/></p><p>Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake.</p>
+</div>
+<div class="block-heading_block">
+
+
+        <h3>Never say no to more</h3>
+
+    
+</div>
+<div class="block-paragraph_block"><p>Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert.</p><p>Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.</p>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var map;
+        function initMap() {
+        map = new google.maps.Map(document.getElementById('map'), {
+            center: {
+                lat: 63.9095213,
+                lng: -16.7093877
+            },
+            zoom: 15,
+            scrollwheel: false
+        });
+        var marker = new google.maps.Marker({
+            position: {
+                lat: 63.9095213,
+                lng: -16.7093877
+            },
+            map: map,
+            title: 'Hof'
+        });
+        }
+    </script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw&callback=initMap" async defer></script>
+
+
+</main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        
+
+<div class="container" role="contentinfo">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <ul class="list-inline text-center">
+                <li>
+                    <a href="https://github.com/wagtail/wagtail">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/wagtailcms" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://wagtail.org/" target="_blank">
+                        <span class="fa-stack fa-lg">
+                            <i class="fa fa-circle fa-stack-2x"></i>
+                            <i class="fa fa-link fa-stack-1x fa-inverse"></i>
+                        </span>
+                    </a>
+                </li>
+            </ul>
+            
+
+<div class="copyright text-center text-muted" role="note">
+    <p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>"If you read a lot you're well read / If you eat a lot you're well bread."</i></p>
+</div>
+
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    
+    <script src="/static/js/jquery-1.12.4.min.js"></script>
+    <script src="/static/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
